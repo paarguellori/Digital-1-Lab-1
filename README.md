@@ -1,6 +1,6 @@
 # Informe de laboratorio 1: compuerta NOT TTL (74LS04) frente a CMOS (CD4069)
 
-**Curso:** Electrónica Digital I · **Fecha de montaje:** 6 y 7 de diciembre de 2026
+**Curso:** Electrónica Digital I
 
 **Integrantes:**
 
@@ -204,7 +204,7 @@ Son umbrales de conmutación (V_th), no los límites garantizados. Por eso puede
 - Método de los cursores: pusimos el cursor 1 en el valle de la triangular y el cursor 2 en el instante en que la salida cambia; el voltaje que marca el cursor 2 (fuente CH1) es el de la entrada en ese instante.
 - Umbrales: V_IH = 3.08 V y V_IL = 2.16 V. La zona de cambio de la salida es una banda con ruido, así que tomamos su centro, con una incertidumbre de unos ±0.2 V.
 - Sin generador: con el pin 1 a tierra, el pin 2 midió 4.8 V con el multímetro; con el pin 1 a 5 V, midió 0 V. Esa lectura de 4.8 V es menor que la que medimos después con 1 kΩ de carga (4.909 V, Tabla 10), lo que no es posible si la salida no cambió, porque la carga solo puede bajar el voltaje. No registramos en qué rango ni en qué momento se tomó; la tomamos como lectura aproximada y no la usamos en los cálculos.
-- Repetición: el 7 de diciembre repetimos la medida con la tierra del montaje revisada y obtuvimos los mismos valores (Figura 7): V_OH ≈ 5.1 V, cambio con la entrada subiendo ≈ 3.0 V y con la entrada bajando ≈ 2.3 V, leídos en la pantalla sin cursores.
+- Repetición: repetimos la medida con la tierra del montaje revisada y obtuvimos los mismos valores (Figura 7): V_OH ≈ 5.1 V, cambio con la entrada subiendo ≈ 3.0 V y con la entrada bajando ≈ 2.3 V, leídos en la pantalla sin cursores.
 - Capturas: Figura 6.
 
 ![VIH 74LS04 simulado](capturas/74LS04/Simulacion/Caracterizacion/VIH_74LS04_sim.png)
@@ -221,7 +221,7 @@ Son umbrales de conmutación (V_th), no los límites garantizados. Por eso puede
 
 ![Verificación 74LS04](capturas/74LS04/Medicion/Caracterizacion/Verificacion_74LS04_med.jpg)
 
-*Figura 7. 74LS04, repetición del 7 de diciembre con la tierra revisada: mismos niveles y umbrales que el día anterior.*
+*Figura 7. 74LS04, repetición con la tierra revisada: mismos niveles y umbrales que en la primera medida.*
 
 **CD4069 simulado** (4069BCP_5V, *Real pin models*, sin carga).
 
@@ -643,7 +643,7 @@ $$P_{tot} = P_{est} + P_{din}$$
 - Los umbrales están cerca de 2.5 V, la mitad de la alimentación. En un LS el umbral típico es ≈ 1.3 V.
 - La corriente de alimentación es casi la misma con la salida alta y con la salida baja (0.75 y 0.72 mA). Además, es menor que los valores típicos de la hoja (1.2 y 3.6 mA).
 
-Ese conjunto se parece más al de un chip CMOS. La repetición del 7 de diciembre con la tierra revisada dio lo mismo (Figura 7), así que no lo atribuimos a una mala conexión de tierra. Las entradas al aire de las otras compuertas pueden explicar consumo extra y ruido, pero no el nivel de salida ni el umbral de la compuerta medida: en TTL una entrada al aire se comporta como un 1.
+Ese conjunto se parece más al de un chip CMOS. La repetición con la tierra revisada dio lo mismo (Figura 7), así que no lo atribuimos a una mala conexión de tierra. Las entradas al aire de las otras compuertas pueden explicar consumo extra y ruido, pero no el nivel de salida ni el umbral de la compuerta medida: en TTL una entrada al aire se comporta como un 1.
 
 No determinamos la causa. Hay dos hipótesis:
 
